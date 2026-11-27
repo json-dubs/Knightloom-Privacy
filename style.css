@@ -1,0 +1,6 @@
+:root{color-scheme:light dark;--bg:#fff;--fg:#1a1a1a;--muted:#666;--link:#0b5fff}
+@media (prefers-color-scheme:dark){:root{--bg:#121212;--fg:#eee;--muted:#aaa;--link:#7aa7ff}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,sans-serif}
+header,main,footer{max-width:42rem;margin:0 auto;padding:1rem}
+nav a{margin-right:1rem}a{color:var(--link)}
+footer{color:var(--muted);font-size:.9rem;border-top:1px solid var(--muted)}
